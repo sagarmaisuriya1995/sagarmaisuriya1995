@@ -50,4 +50,4 @@
 
 English · Finnish (learning) · Hindi · Gujarati
 
-<p align="center"><i>*Open to junior Embedded / IoT roles in Finland. Feel free to reach out!*</i></p>
+<p align="center"><i>Open to junior Embedded / IoT roles in Finland. Feel free to reach out!</i></p>
