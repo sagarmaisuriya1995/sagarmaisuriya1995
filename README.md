@@ -42,7 +42,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [Project 1](https://github.com/sagarmaisuriya1995/REPO-NAME) | _Short description of what it does_ | C, ESP32 |
+| [rpi-boot-energy-thesis](https://github.com/sagarmaisuriya1995/rpi-boot-energy-thesis) | Bachelor's thesis: measured Raspberry Pi boot energy (65 s, 168 J) and modelled when power gating saves energy | Raspberry Pi, Python, LTspice, PicoScope | 
 | [Project 2](https://github.com/sagarmaisuriya1995/REPO-NAME) | _Short description of what it does_ | Python |
 | [Project 3](https://github.com/sagarmaisuriya1995/REPO-NAME) | _Short description of what it does_ | — |
 
@@ -50,4 +50,4 @@
 
 English · Finnish (learning) · Hindi · Gujarati
 
-<p align="center"><i>Open to thesis, internship and junior opportunities. Feel free to reach out!</i></p>
+<p align="center"><i>*Open to junior Embedded / IoT roles in Finland. Feel free to reach out!*</i></p>
