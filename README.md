@@ -10,11 +10,11 @@
 
 ## 🚀 About me
 
-- 🎓 Finishing my Bachelor's degree in ICT at Turku AMK (graduating 2026)
+- 🎓 Graduated with a Bachelor's degree in ICT from Turku AMK (December 2026)
 - 🔌 Focus: **embedded systems, IoT, software and data**
-- 🔍 Seeking an **IoT / Embedded internship (2026)**, thesis commissioner or junior role in Finland
+- 🔍 Open to **junior Embedded / IoT roles** in Finland
 - 💼 I also run my own small business in Finland, so I know customer service, responsibility and deadlines first-hand
-- 🌱 Currently learning: _ADD WHAT YOU ARE LEARNING_
+- 🌱 Currently learning: Raspberry Pi 5 power modes and IoT sensor networks, STM32
 
 ## 🛠️ Tech stack
 
